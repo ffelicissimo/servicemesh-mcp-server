@@ -1,0 +1,54 @@
+{
+  "name": "servicemesh-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for Red Hat OpenShift Service Mesh / Istio. Enables AI agents to manage Istio resources (VirtualService, DestinationRule, Gateway, AuthorizationPolicy, PeerAuthentication) and query mesh observability via the Kubernetes API.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "servicemesh-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "service-mesh",
+    "istio",
+    "openshift-service-mesh",
+    "redhat",
+    "red-hat",
+    "envoy",
+    "kiali",
+    "openshift",
+    "kubernetes",
+    "ai",
+    "llm",
+    "cursor",
+    "claude"
+  ],
+  "author": "Fernando Felicissimo",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ffelicissimo/servicemesh-mcp-server.git"
+  },
+  "homepage": "https://github.com/ffelicissimo/servicemesh-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/ffelicissimo/servicemesh-mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
